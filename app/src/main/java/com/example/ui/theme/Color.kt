@@ -1,0 +1,86 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Stitch Design System Colors — Shri Jamnadas Adukia Balika Vidyalay
+val LightPrimary = Color(0xFF93000B)
+val LightOnPrimary = Color(0xFFFFFFFF)
+val LightPrimaryContainer = Color(0xFFB91C1C)
+val LightOnPrimaryContainer = Color(0xFFFFCDC7)
+
+val LightSecondary = Color(0xFF006A63)
+val LightOnSecondary = Color(0xFFFFFFFF)
+val LightSecondaryContainer = Color(0xFF99EFE5)
+val LightOnSecondaryContainer = Color(0xFF006F67)
+
+val LightTertiary = Color(0xFF00497F)
+val LightOnTertiary = Color(0xFFFFFFFF)
+val LightTertiaryContainer = Color(0xFF0061A6)
+val LightOnTertiaryContainer = Color(0xFFC1DBFF)
+
+val LightError = Color(0xFFBA1A1A)
+val LightOnError = Color(0xFFFFFFFF)
+val LightErrorContainer = Color(0xFFFFDAD6)
+val LightOnErrorContainer = Color(0xFF93000A)
+
+val WarningColor = Color(0xFFB45309)
+val OnWarningColor = Color(0xFFFFFFFF)
+val WarningContainerColor = Color(0xFFFEF3C7)
+val OnWarningContainerColor = Color(0xFF78350F)
+
+val LightBackground = Color(0xFFFBF9F5)
+val LightOnBackground = Color(0xFF1B1C1A)
+val LightSurface = Color(0xFFFBF9F5)
+val LightSurfaceDim = Color(0xFFDBDAD6)
+val LightSurfaceBright = Color(0xFFFBF9F5)
+val LightSurfaceContainerLowest = Color(0xFFFFFFFF)
+val LightSurfaceContainerLow = Color(0xFFF5F3EF)
+val LightSurfaceContainer = Color(0xFFF0EEEA)
+val LightSurfaceContainerHigh = Color(0xFFEAE8E4)
+val LightSurfaceContainerHighest = Color(0xFFE4E2DE)
+val LightOnSurface = Color(0xFF1B1C1A)
+val LightSurfaceVariant = Color(0xFFFFDAD6)
+val LightOnSurfaceVariant = Color(0xFF5B403D)
+val LightOutline = Color(0xFF8F6F6C)
+val LightOutlineVariant = Color(0xFFE4BEB9)
+val LightInverseSurface = Color(0xFF30312E)
+val LightInverseOnSurface = Color(0xFFF2F0EC)
+val LightInversePrimary = Color(0xFFFFB4AB)
+
+// Dark Mode Tokens
+val DarkPrimary = Color(0xFFFFB4AB)
+val DarkOnPrimary = Color(0xFF690005)
+val DarkPrimaryContainer = Color(0xFFB91C1C)
+val DarkOnPrimaryContainer = Color(0xFFFFCDC7)
+
+val DarkSecondary = Color(0xFF80D5CB)
+val DarkOnSecondary = Color(0xFF003733)
+val DarkSecondaryContainer = Color(0xFF007068)
+val DarkOnSecondaryContainer = Color(0xFF9AF0E5)
+
+val DarkTertiary = Color(0xFFA0CAFF)
+val DarkOnTertiary = Color(0xFF003259)
+val DarkTertiaryContainer = Color(0xFF0061A6)
+val DarkOnTertiaryContainer = Color(0xFFC1DBFF)
+
+val DarkError = Color(0xFFFFB4AB)
+val DarkOnError = Color(0xFF690005)
+val DarkErrorContainer = Color(0xFF93000A)
+val DarkOnErrorContainer = Color(0xFFFFDAD6)
+
+val DarkBackground = Color(0xFF131412)
+val DarkOnBackground = Color(0xFFE4E2DE)
+val DarkSurface = Color(0xFF131412)
+val DarkSurfaceContainerLowest = Color(0xFF0E0E0C)
+val DarkSurfaceContainerLow = Color(0xFF1B1C1A)
+val DarkSurfaceContainer = Color(0xFF1F201E)
+val DarkSurfaceContainerHigh = Color(0xFF2A2A28)
+val DarkSurfaceContainerHighest = Color(0xFF343532)
+val DarkOnSurface = Color(0xFFE4E2DE)
+val DarkSurfaceVariant = Color(0xFF5B403D)
+val DarkOnSurfaceVariant = Color(0xFFE4BEB9)
+val DarkOutline = Color(0xFFAB8985)
+val DarkOutlineVariant = Color(0xFF5B403D)
+val DarkInverseSurface = Color(0xFFE4E2DE)
+val DarkInverseOnSurface = Color(0xFF30312E)
+val DarkInversePrimary = Color(0xFFB91C1C)

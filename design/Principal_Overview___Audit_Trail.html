@@ -1,0 +1,340 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Principal Overview &amp; Audit Trail — Adukia Balika Vidyalay ERP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a9e6c431f4824df2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#93000B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B91C1C',
+        'light-on-primary-container': '#FFCDC7',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#00497F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0061A6',
+        'light-on-tertiary-container': '#C1DBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#F0EEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FFDAD6',
+        'light-on-surface-variant': '#5B403D',
+        'light-outline': '#8F6F6C',
+        'light-outline-variant': '#E4BEB9',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F0EC',
+        'light-inverse-primary': '#FFB4AB',
+        'dark-primary': '#FFB4AB',
+        'dark-on-primary': '#690005',
+        'dark-primary-container': '#B91C1C',
+        'dark-on-primary-container': '#FFCDC7',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#A0CAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0061A6',
+        'dark-on-tertiary-container': '#C1DBFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343532',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#5B403D',
+        'dark-on-surface-variant': '#E4BEB9',
+        'dark-outline': '#AB8985',
+        'dark-outline-variant': '#5B403D',
+        'dark-inverse-surface': '#E4E2DE',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#B91C1C',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Shared ERP Sidebar Shell -->
+    <aside class="w-full lg:w-60 shrink-0 bg-light-surface-container-lowest border-b lg:border-b-0 lg:border-r border-light-outline-variant flex flex-col justify-between p-4 lg:min-h-screen">
+      <div class="flex flex-col gap-5">
+        <div class="flex items-center gap-3 pb-3 border-b border-light-surface-container-high">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZT1eT76Afxiv61sedbu7FeRSI_cQtEl67_eHhw0Rjgol_Fe4P3xvMvQ_pyIRHbAQThCocCZzNrZnvePXYvbu0nNec19LvLJI_Qfshcl_pGZAAB60id8aZrbtBI-0Y_LMGOkaRYXYC9Cv9jE1n5rtIX1hp4A_7ShP0yvhTdyIGpcUb3LUJ5VQ5p8fhWghjiu5-dw_LuxzXTrdNjB-TxZhuHQ_76cgZLy8UBjlTamQt24jbsry1NHX5GG4" alt="School Crest" class="h-10 w-10 rounded-full object-contain border border-light-outline-variant p-0.5" data-stitch-original-src="6104c2d31899a032===../../uploads/school_logo-273af6.jpg">
+          <div>
+            <p class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">Adukia ERP</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kandivali West</p>
+          </div>
+        </div>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Academic Year</span>
+          <select class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option selected>2026-2027 (Active)</option>
+            <option>2025-2026 (Archived)</option>
+            <option>2024-2025 (Archived)</option>
+          </select>
+        </label>
+
+        <nav aria-label="ERP Navigation" class="flex flex-col gap-1">
+          <a href="#" class="flex items-center gap-3 rounded px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+            <span>Admin &amp; GR Register</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 rounded px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">payments</span>
+            <span>Accountant &amp; Fees</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 rounded px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+            <span>Attendance &amp; CCE</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 rounded px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">campaign</span>
+            <span>Notice Publisher</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 rounded px-3 py-2 bg-light-surface-variant text-light-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+            <span>Audit Logs</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-4 mt-4 border-t border-light-surface-container-high flex items-center gap-3">
+        <div class="h-9 w-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-md">VJ</div>
+        <div>
+          <p class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Dr. Vandana Joshi</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Principal · Super Admin</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Principal Workspace -->
+    <main class="flex-1 p-6 flex flex-col gap-6 min-w-0">
+      <header class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Principal Overview &amp; Audit Trail</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">School-wide compliance, immutable fee &amp; marks audit logs, and Leaving Certificate approvals.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Export Audit CSV</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- 4 School-wide KPIs -->
+      <section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-4 shadow-sm flex flex-col justify-between gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">School Attendance Today</span>
+          <p class="font-headline text-headline-md text-light-secondary tabular-nums" data-design-text-token="headline-md">94.8%</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">1,746 / 1,842 present</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-4 shadow-sm flex flex-col justify-between gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Term II Collection</span>
+          <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">₹14,82,500</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">92.4% of term target</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-4 shadow-sm flex flex-col justify-between gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Audit Events (2026–27)</span>
+          <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">142</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Discounts, receipts &amp; marks</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-4 shadow-sm flex flex-col justify-between gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Pending LC Approvals</span>
+          <p class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">3</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Awaiting Principal sign-off</p>
+        </article>
+      </section>
+
+      <!-- Immutable Audit Logs (8 cols) + Leaving Certificate Sign-Off (4 cols) -->
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+        <section class="xl:col-span-8 flex flex-col gap-3 min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Immutable Audit Trail (audit_logs)</h2>
+            <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">Append-Only · RLS Protected</span>
+          </div>
+
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded-lg border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="label-md">Audit ID</span></th>
+                  <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="label-md">Actor</span></th>
+                  <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="label-md">Event</span></th>
+                  <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-on-surface-variant whitespace-nowrap"><span data-design-text-token="label-md">Old → New Values</span></th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-surface-container-high">
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-4 py-2.5 font-mono text-mono-sm text-light-on-surface whitespace-nowrap">#9942</td>
+                  <td class="px-4 py-2.5 font-body text-body-md text-light-on-surface whitespace-nowrap">R. Kulkarni (Accountant)</td>
+                  <td class="px-4 py-2.5 whitespace-nowrap">
+                    <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center rounded-full bg-warning-container px-2.5 py-0.5 text-on-warning-container whitespace-nowrap">
+                      <span class="font-label text-label-sm" data-design-text-token="label-sm">Fee Discount</span>
+                    </span>
+                  </td>
+                  <td class="px-4 py-2.5 font-mono text-mono-sm text-light-on-surface-variant whitespace-nowrap">₹7,450 → ₹6,450 (Sibling)</td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-4 py-2.5 font-mono text-mono-sm text-light-on-surface whitespace-nowrap">#9941</td>
+                  <td class="px-4 py-2.5 font-body text-body-md text-light-on-surface whitespace-nowrap">P. Sawant (Teacher)</td>
+                  <td class="px-4 py-2.5 whitespace-nowrap">
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center rounded-full bg-light-secondary px-2.5 py-0.5 text-light-on-secondary whitespace-nowrap">
+                      <span class="font-label text-label-sm" data-design-text-token="label-sm">CCE Marks</span>
+                    </span>
+                  </td>
+                  <td class="px-4 py-2.5 font-mono text-mono-sm text-light-on-surface-variant whitespace-nowrap">Summative: 71 → 74 (A1)</td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low">
+                  <td class="px-4 py-2.5 font-mono text-mono-sm text-light-on-surface whitespace-nowrap">#9939</td>
+                  <td class="px-4 py-2.5 font-body text-body-md text-light-on-surface whitespace-nowrap">R. Kulkarni (Accountant)</td>
+                  <td class="px-4 py-2.5 whitespace-nowrap">
+                    <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center rounded-full bg-light-error-container px-2.5 py-0.5 text-light-on-error-container whitespace-nowrap">
+                      <span class="font-label text-label-sm" data-design-text-token="label-sm">Receipt Void</span>
+                    </span>
+                  </td>
+                  <td class="px-4 py-2.5 font-mono text-mono-sm text-light-on-surface-variant whitespace-nowrap">JA-2026-1079: Paid → Voided</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Leaving Certificate Approval Card (4 cols) -->
+        <aside class="xl:col-span-4 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-5 shadow-sm flex flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Leaving Certificate (LC)</h2>
+            <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">verified</span>
+          </div>
+
+          <div class="rounded bg-light-surface-container-low p-4 flex flex-col gap-2 text-body-sm">
+            <div class="flex justify-between">
+              <span class="text-light-on-surface-variant">Student</span>
+              <span class="font-medium text-light-on-surface">Sneha Prakash Deshmukh</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-light-on-surface-variant">GR Number</span>
+              <span class="font-mono text-mono-sm text-light-on-surface">GR-2025-0198</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-light-on-surface-variant">SARAL ID</span>
+              <span class="font-mono text-mono-sm text-light-on-surface">2025261904500112233</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-light-on-surface-variant">Reason</span>
+              <span class="text-light-on-surface">Passed SSC · Higher Studies</span>
+            </div>
+          </div>
+
+          <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary px-5 py-2.5 text-light-on-primary shadow-sm hover:bg-light-primary-container transition-colors duration-state-change whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">picture_as_pdf</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Approve &amp; Issue LC PDF</span>
+          </button>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Adukia Vidyalay",
+  "description": "School ERP, Parent App, Teacher Roll Call & CCE Portal, and Public Showcase for Shri Jamnadas Adukia Balika Vidyalay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

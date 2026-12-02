@@ -1,0 +1,294 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Mobile Roll Call — Adukia Balika Vidyalay</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a9e6c431f4824df2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#93000B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B91C1C',
+        'light-on-primary-container': '#FFCDC7',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#00497F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0061A6',
+        'light-on-tertiary-container': '#C1DBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#F0EEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FFDAD6',
+        'light-on-surface-variant': '#5B403D',
+        'light-outline': '#8F6F6C',
+        'light-outline-variant': '#E4BEB9',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F0EC',
+        'light-inverse-primary': '#FFB4AB',
+        'dark-primary': '#FFB4AB',
+        'dark-on-primary': '#690005',
+        'dark-primary-container': '#B91C1C',
+        'dark-on-primary-container': '#FFCDC7',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#A0CAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0061A6',
+        'dark-on-tertiary-container': '#C1DBFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343532',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#5B403D',
+        'dark-on-surface-variant': '#E4BEB9',
+        'dark-outline': '#AB8985',
+        'dark-outline-variant': '#5B403D',
+        'dark-inverse-surface': '#E4E2DE',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#B91C1C',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen">
+  <div class="min-h-screen flex flex-col max-w-[390px] mx-auto bg-light-surface pb-20">
+    <!-- Top Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-4 py-3 flex flex-col gap-2.5">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZT1eT76Afxiv61sedbu7FeRSI_cQtEl67_eHhw0Rjgol_Fe4P3xvMvQ_pyIRHbAQThCocCZzNrZnvePXYvbu0nNec19LvLJI_Qfshcl_pGZAAB60id8aZrbtBI-0Y_LMGOkaRYXYC9Cv9jE1n5rtIX1hp4A_7ShP0yvhTdyIGpcUb3LUJ5VQ5p8fhWghjiu5-dw_LuxzXTrdNjB-TxZhuHQ_76cgZLy8UBjlTamQt24jbsry1NHX5GG4" alt="School Crest" class="h-9 w-9 rounded-full object-contain border border-light-outline-variant p-0.5" data-stitch-original-src="6104c2d31899a032===../../uploads/school_logo-273af6.jpg">
+          <div>
+            <p class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">Std VIII-A Roll Call</p>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">02 Dec 2026 · AY 2026-27</p>
+          </div>
+        </div>
+        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center rounded-full bg-light-secondary px-2.5 py-0.5 text-light-on-secondary whitespace-nowrap">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Offline Ready</span>
+        </span>
+      </div>
+
+      <!-- Summary Counters -->
+      <div class="grid grid-cols-2 gap-2 pt-1">
+        <div class="rounded bg-light-surface-container-low px-3 py-2 flex items-center justify-between">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Present</span>
+          <span id="present-count" class="font-headline text-title-lg text-light-secondary tabular-nums" data-design-text-token="title-lg">38</span>
+        </div>
+        <div class="rounded bg-light-error-container px-3 py-2 flex items-center justify-between">
+          <span class="font-label text-label-sm text-light-on-error-container" data-design-text-token="label-sm">Absent (Alert)</span>
+          <span id="absent-count" class="font-headline text-title-lg text-light-on-error-container tabular-nums" data-design-text-token="title-lg">2</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 1-Tap Roll Call List -->
+    <main class="flex-1 px-4 py-4 flex flex-col gap-3">
+      <div class="flex items-center justify-between">
+        <h1 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Tap to Mark Absent</h1>
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">40 Students</span>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <button type="button" onclick="toggleStatus(this)" class="w-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-3.5 shadow-sm flex items-center justify-between gap-3 text-left">
+          <div class="flex items-center gap-3">
+            <span class="font-mono text-mono-md text-light-on-surface-variant w-7">14</span>
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Aarohi Rajesh Patil</p>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">GR-2026-0412</p>
+            </div>
+          </div>
+          <span class="status-pill inline-flex items-center rounded-full bg-light-secondary px-3 py-1 text-light-on-secondary font-label text-label-sm whitespace-nowrap">Present</span>
+        </button>
+
+        <button type="button" onclick="toggleStatus(this)" class="w-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-3.5 shadow-sm flex items-center justify-between gap-3 text-left">
+          <div class="flex items-center gap-3">
+            <span class="font-mono text-mono-md text-light-on-surface-variant w-7">15</span>
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Diya Prakash Jadhav</p>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">GR-2026-0418</p>
+            </div>
+          </div>
+          <span class="status-pill inline-flex items-center rounded-full bg-light-secondary px-3 py-1 text-light-on-secondary font-label text-label-sm whitespace-nowrap">Present</span>
+        </button>
+
+        <button type="button" onclick="toggleStatus(this)" class="w-full rounded-lg border border-light-error bg-light-error-container p-3.5 shadow-sm flex items-center justify-between gap-3 text-left">
+          <div class="flex items-center gap-3">
+            <span class="font-mono text-mono-md text-light-on-error-container w-7">16</span>
+            <div>
+              <p class="font-title text-title-md text-light-on-error-container" data-design-text-token="title-md">Neha Mahesh More</p>
+              <p class="font-body text-body-sm text-light-on-error-container" data-design-text-token="body-sm">WhatsApp alert queued</p>
+            </div>
+          </div>
+          <span class="status-pill inline-flex items-center rounded-full bg-light-error px-3 py-1 text-light-on-error font-label text-label-sm whitespace-nowrap">Absent</span>
+        </button>
+
+        <button type="button" onclick="toggleStatus(this)" class="w-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-3.5 shadow-sm flex items-center justify-between gap-3 text-left">
+          <div class="flex items-center gap-3">
+            <span class="font-mono text-mono-md text-light-on-surface-variant w-7">17</span>
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tanvi Santosh Shinde</p>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">GR-2026-0421</p>
+            </div>
+          </div>
+          <span class="status-pill inline-flex items-center rounded-full bg-light-secondary px-3 py-1 text-light-on-secondary font-label text-label-sm whitespace-nowrap">Present</span>
+        </button>
+
+        <button type="button" onclick="toggleStatus(this)" class="w-full rounded-lg border border-light-error bg-light-error-container p-3.5 shadow-sm flex items-center justify-between gap-3 text-left">
+          <div class="flex items-center gap-3">
+            <span class="font-mono text-mono-md text-light-on-error-container w-7">18</span>
+            <div>
+              <p class="font-title text-title-md text-light-on-error-container" data-design-text-token="title-md">Rutuja Anil Kamble</p>
+              <p class="font-body text-body-sm text-light-on-error-container" data-design-text-token="body-sm">WhatsApp alert queued</p>
+            </div>
+          </div>
+          <span class="status-pill inline-flex items-center rounded-full bg-light-error px-3 py-1 text-light-on-error font-label text-label-sm whitespace-nowrap">Absent</span>
+        </button>
+      </div>
+
+      <!-- Primary Submit CTA -->
+      <div class="pt-2">
+        <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary px-5 py-3 text-light-on-primary shadow-sm hover:bg-light-primary-container whitespace-nowrap">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Submit Roll Call &amp; Alert Parents</span>
+        </button>
+      </div>
+    </main>
+
+    <!-- Fixed Mobile Bottom Navigation -->
+    <nav aria-label="Teacher Mobile Navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-light-surface-container-lowest border-t border-light-outline-variant px-4 py-2 flex items-center justify-around z-30">
+      <a href="#" class="flex flex-col items-center gap-0.5 text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">fact_check</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Roll Call</span>
+      </a>
+      <a href="#" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">assignment_add</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Homework</span>
+      </a>
+      <a href="#" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">grading</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">CCE Marks</span>
+      </a>
+      <a href="#" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">campaign</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Notices</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    function toggleStatus(btn) {
+      const pill = btn.querySelector('.status-pill');
+      const isPresent = pill.textContent.trim() === 'Present';
+      if (isPresent) {
+        pill.textContent = 'Absent';
+        pill.className = 'status-pill inline-flex items-center rounded-full bg-light-error px-3 py-1 text-light-on-error font-label text-label-sm whitespace-nowrap';
+        btn.className = 'w-full rounded-lg border border-light-error bg-light-error-container p-3.5 shadow-sm flex items-center justify-between gap-3 text-left';
+      } else {
+        pill.textContent = 'Present';
+        pill.className = 'status-pill inline-flex items-center rounded-full bg-light-secondary px-3 py-1 text-light-on-secondary font-label text-label-sm whitespace-nowrap';
+        btn.className = 'w-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-3.5 shadow-sm flex items-center justify-between gap-3 text-left';
+      }
+    }
+  </script>
+
+
+</body></html>
